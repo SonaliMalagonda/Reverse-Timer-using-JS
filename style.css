@@ -1,0 +1,108 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(20deg, #d9d6ef);
+    display: grid;
+    place-content: center;
+}
+.container{
+    width: 350px;
+    padding: 20px 30px;
+    background: #f0e4ea;
+    border-radius: 8px;
+    box-shadow: 0 0 5px transparent;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+
+}.container h2{
+    font-size: 3.5em;
+    font-weight: 520;
+    color: #ec72c3 ;
+    text-shadow: 1px 2px 4px  #de9dc8;    
+}
+.container .input-field{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+    gap: 8px;
+    flex-direction: column;
+
+}
+
+.container .input-field label{
+    font-size: 1em;
+    font-weight: 580;
+    color: #808080 ;
+    margin-bottom: 10px;
+}
+.container .input-field input{
+    padding: 8px 10px;
+    width: 250px;
+    border-radius: 5px;
+    outline: none;
+    background: #ec72c3;
+    font-size: 1.2em;
+    font-weight: 510;
+    color: black;
+    border: 1.5px solid rgb(151, 146, 146);
+    text-align: center;
+    transition: all ease-in 0.2s;
+    
+}
+.container .input-field input:hover{
+    background-color: rgba(131, 232, 133, 0.7);
+    box-shadow: 1px 1px 2px #7d7375;
+    border: rgba(255, 255, 0, 0.26);    
+}
+.container .action-container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+.container .action-container button{
+    padding: 10px 35px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all ease-in 0.2s;
+    outline: none; 
+    font-weight: 580; 
+   
+}
+#btn-start{
+    background: #9dc209 ;
+    color: black;
+    border: 2px solid #9dc209 ;    
+}
+#btn-reset{
+    background: #e54762 ;
+    color: black;
+    border: 2px solid #e54762;
+}
+.container .action-container button:active{
+    scale: 0.8;
+}
+.container .action-container button:hover{
+    background-color: #ebbccc;
+    box-shadow: 1px 2px 4px #4f4749;
+    border: rgba(255, 255, 0, 0.26);
+}
+.container p{
+    font-size: 1em;
+    font-weight: 580;
+    color: #808080;
+}
+
